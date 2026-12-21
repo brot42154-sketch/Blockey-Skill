@@ -1,0 +1,4 @@
+projects/*/build/frames/
+projects/*/build/preview/
+projects/*/build/mix_raw.wav
+videos/*.mp4

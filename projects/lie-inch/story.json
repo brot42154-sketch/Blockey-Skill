@@ -1,0 +1,738 @@
+{
+ "title": "Every Lie = +1 Inch",
+ "logline": "In a school where every lie makes you grow one inch, one kid abuses it until his crush tells the truth \u2014 and he grows anyway.",
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "seed": 1,
+ "tail": 0.5,
+ "style": {
+  "caption": {
+   "size": 56,
+   "y": 0.725,
+   "anim": "pop",
+   "highlight": "#ffdc1f",
+   "stroke": 10
+  },
+  "clapBursts": true,
+  "saturate": 1.2,
+  "contrast": 1.06,
+  "vignette": 0.42,
+  "cutSfx": "tick",
+  "cutGain": 0.28
+ },
+ "cast": {
+  "hero": {
+   "preset": "kid",
+   "shirt": "#1fbf6a",
+   "shirtDesign": "stripe",
+   "hat": "cap",
+   "hatColor": "#e8352e",
+   "expr": "smile"
+  },
+  "teacher": {
+   "preset": "teacher",
+   "expr": "angry"
+  },
+  "mom": {
+   "preset": "mom",
+   "shirt": "#9b59d0",
+   "expr": "sus"
+  },
+  "crush": {
+   "preset": "girl",
+   "shirt": "#ff5fa2",
+   "shirtDesign": "heart",
+   "hair": "pony",
+   "hairColor": "#5a3a1e",
+   "extras": [
+    "blush"
+   ],
+   "expr": "smile"
+  },
+  "k2": {
+   "preset": "boy",
+   "shirt": "#2b7bf0",
+   "expr": "smile"
+  },
+  "k3": {
+   "preset": "girl",
+   "shirt": "#ffb84d",
+   "hair": "bun",
+   "hairColor": "#2e1e12",
+   "expr": "smile"
+  }
+ },
+ "shots": [
+  {
+   "set": "classroom",
+   "setOpts": {
+    "board": "HOMEWORK\nDUE TODAY"
+   },
+   "mood": "day",
+   "in": "glitch",
+   "lines": [
+    "In this school,",
+    "every lie makes you",
+    "*grow one inch.*"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -1.0,
+      0,
+      4.2
+     ],
+     "face": "front",
+     "expr": "smirk",
+     "hold": {
+      "type": "book",
+      "arm": "L"
+     },
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 0.9
+      },
+      {
+       "do": "nod",
+       "at": "every lie",
+       "dur": 0.5
+      },
+      {
+       "expr": "happy",
+       "at": "grow one inch.",
+       "sfx": false
+      },
+      {
+       "do": "cheer",
+       "at": "grow one inch.",
+       "dur": 0.9,
+       "sfx": "boing"
+      }
+     ]
+    },
+    "k2": {
+     "spot": "desk2",
+     "expr": "surprised",
+     "do": [
+      {
+       "expr": "shock",
+       "at": "grow one inch."
+      }
+     ]
+    },
+    "k3": {
+     "spot": "desk5",
+     "expr": "smile"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "angle": "eye",
+    "from": "front-left",
+    "move": "push",
+    "amount": 0.25,
+    "look": [
+     0,
+     0.35,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "punch": 0.2,
+     "at": "grow one inch."
+    },
+    {
+     "shake": 0.1,
+     "at": "grow one inch.+0.04"
+    },
+    {
+     "stamp": {
+      "text": "+1 INCH",
+      "y": 0.62
+     },
+     "at": "grow one inch.+0.08"
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "setOpts": {
+    "board": "HOMEWORK\nDUE TODAY"
+   },
+   "mood": "day",
+   "in": "cut",
+   "lines": [
+    "Homework's done?",
+    "Yep.",
+    "*Grow.*"
+   ],
+   "cast": {
+    "teacher": {
+     "at": [
+      -2.8,
+      0,
+      4.4
+     ],
+     "face": "front",
+     "expr": "angry",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 0.8
+      },
+      {
+       "do": "point",
+       "dir": "right",
+       "at": 0.3,
+       "dur": 0.6,
+       "sfx": false
+      },
+      {
+       "expr": "surprised",
+       "at": "Grow."
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      0.8,
+      0,
+      3.4
+     ],
+     "face": "front",
+     "expr": "smirk",
+     "do": [
+      {
+       "do": "nod",
+       "at": "Yep.",
+       "dur": 0.4
+      },
+      {
+       "expr": "happy",
+       "at": "Grow.",
+       "sfx": false
+      },
+      {
+       "do": "cheer",
+       "at": "Grow.",
+       "dur": 0.8,
+       "sfx": "boing"
+      }
+     ]
+    },
+    "k2": {
+     "at": [
+      -4.6,
+      0,
+      2.2
+     ],
+     "face": "front",
+     "expr": "surprised",
+     "do": [
+      {
+       "expr": "shock",
+       "at": "Grow."
+      }
+     ]
+    },
+    "k3": {
+     "at": [
+      4.8,
+      0,
+      2.4
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "expr": "laugh",
+       "at": "Grow."
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "teacher",
+     "hero"
+    ],
+    "shot": "full",
+    "angle": "eye",
+    "from": "front",
+    "move": "push",
+    "amount": 0.22,
+    "whip": {
+     "to": "hero",
+     "at": "Yep.-0.05",
+     "dur": 0.24,
+     "shot": "full",
+     "angle": "eye"
+    }
+   },
+   "fx": [
+    {
+     "punch": 0.18,
+     "at": "Grow."
+    },
+    {
+     "shake": 0.09,
+     "at": "Grow.+0.03"
+    },
+    {
+     "stamp": {
+      "text": "LIAR +1",
+      "y": 0.55
+     },
+     "at": "Grow.+0.06"
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "in": "cut",
+   "lines": [
+    "Who ate the cookies?",
+    "Not me.",
+    "*Grow.*"
+   ],
+   "cast": {
+    "mom": {
+     "spot": "center",
+     "at": [
+      -1.2,
+      0,
+      2.2
+     ],
+     "face": "front",
+     "expr": "sus",
+     "hold": "cup",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 0.8
+      },
+      {
+       "do": "point",
+       "dir": "right",
+       "at": 0.25,
+       "dur": 0.5,
+       "sfx": false
+      },
+      {
+       "expr": "shock",
+       "at": "Grow."
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      2.4,
+      0,
+      1.6
+     ],
+     "face": "front-left",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "shake",
+       "at": "Not me.",
+       "dur": 0.5
+      },
+      {
+       "expr": "happy",
+       "at": "Grow.",
+       "sfx": false
+      },
+      {
+       "do": "cheer",
+       "at": "Grow.",
+       "dur": 0.9,
+       "sfx": "boing"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "mom",
+     "hero"
+    ],
+    "shot": "cowboy",
+    "angle": "eye",
+    "from": "front-right",
+    "move": "push",
+    "amount": 0.3
+   },
+   "fx": [
+    {
+     "punch": 0.18,
+     "at": "Grow."
+    },
+    {
+     "shake": 0.1,
+     "at": "Grow.+0.03"
+    },
+    {
+     "stamp": {
+      "text": "LIAR +1",
+      "y": 0.58
+     },
+     "at": "Grow.+0.06"
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "in": "cut",
+   "lines": [
+    "Mom said,",
+    "\"I'm not mad.\"",
+    "*Grow.*"
+   ],
+   "cast": {
+    "mom": {
+     "at": [
+      -1.2,
+      0,
+      2.2
+     ],
+     "face": "front",
+     "expr": "smile",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 0.9
+      },
+      {
+       "expr": "cringe",
+       "at": "Grow.",
+       "sfx": false
+      },
+      {
+       "do": "facepalm",
+       "at": "Grow.+0.1",
+       "dur": 1.4,
+       "hold": true,
+       "sfx": false
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      2.4,
+      0,
+      1.6
+     ],
+     "face": "front-left",
+     "expr": "smile",
+     "do": [
+      {
+       "expr": "happy",
+       "at": "Grow.",
+       "sfx": false
+      },
+      {
+       "do": "cheer",
+       "at": "Grow.",
+       "dur": 0.9,
+       "sfx": "boing"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "mom",
+     "hero"
+    ],
+    "shot": "full",
+    "angle": "eye",
+    "from": "front-right",
+    "move": "pull",
+    "amount": 0.26
+   },
+   "fx": [
+    {
+     "punch": 0.18,
+     "at": "Grow."
+    },
+    {
+     "shake": 0.1,
+     "at": "Grow.+0.03"
+    },
+    {
+     "stamp": {
+      "text": "MOM +1",
+      "y": 0.58
+     },
+     "at": "Grow.+0.06"
+    }
+   ]
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "in": "whip",
+   "lines": [
+    "Then my crush said,",
+    "\"I like you.\"",
+    "\u2026Nothing."
+   ],
+   "cast": {
+    "crush": {
+     "at": [
+      -1.6,
+      0,
+      7.0
+     ],
+     "expr": "love",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 1.0
+      },
+      {
+       "do": "wave",
+       "at": "\"I like you.\"",
+       "dur": 0.8,
+       "sfx": false
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      1.6,
+      0,
+      7.0
+     ],
+     "expr": "surprised",
+     "do": [
+      {
+       "expr": "love",
+       "at": "\"I like you.\"",
+       "sfx": false
+      },
+      {
+       "do": "shake",
+       "at": "Nothing.",
+       "dur": 0.5,
+       "sfx": "tick"
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 4
+   },
+   "camera": {
+    "on": [
+     "crush",
+     "hero"
+    ],
+    "shot": "cowboy",
+    "angle": "eye",
+    "from": "front",
+    "move": "push",
+    "amount": 0.22
+   },
+   "fx": [
+    {
+     "icon": "heart",
+     "on": "crush",
+     "at": "\"I like you.\"",
+     "dur": 1.1
+    },
+    {
+     "sparkle": "crush",
+     "at": "\"I like you.\"+0.05",
+     "sfx": false
+    },
+    {
+     "punch": 0.14,
+     "at": "Nothing."
+    },
+    {
+     "icon": "dots",
+     "on": "hero",
+     "at": "Nothing.",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "in": "cut",
+   "lines": [
+    "So I said,",
+    "\"Me too.\"",
+    "*Grow.*"
+   ],
+   "cast": {
+    "crush": {
+     "at": [
+      -1.6,
+      0,
+      7.0
+     ],
+     "expr": "happy",
+     "do": [
+      {
+       "do": "wave",
+       "at": "\"Me too.\"",
+       "dur": 0.7,
+       "sfx": false
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      1.6,
+      0,
+      7.0
+     ],
+     "expr": "smile",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "dur": 0.7
+      },
+      {
+       "expr": "happy",
+       "at": "Grow.",
+       "sfx": false
+      },
+      {
+       "do": "cheer",
+       "at": "Grow.",
+       "dur": 0.9,
+       "sfx": "boing"
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 4
+   },
+   "camera": {
+    "on": [
+     "crush",
+     "hero"
+    ],
+    "shot": "cowboy",
+    "angle": "eye",
+    "from": "front",
+    "move": "push",
+    "amount": 0.24
+   },
+   "fx": [
+    {
+     "punch": 0.18,
+     "at": "Grow."
+    },
+    {
+     "shake": 0.1,
+     "at": "Grow.+0.03"
+    },
+    {
+     "stamp": {
+      "text": "+1 INCH",
+      "y": 0.58
+     },
+     "at": "Grow.+0.06"
+    },
+    {
+     "sparkle": "crush",
+     "at": "Grow.+0.1",
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "setOpts": {
+    "board": "HOMEWORK\nDUE TODAY"
+   },
+   "mood": "day",
+   "in": "glitch",
+   "lines": [
+    "Wait\u2026",
+    "*what?*"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -1.0,
+      0,
+      4.2
+     ],
+     "face": "front",
+     "expr": "shock",
+     "do": [
+      {
+       "do": "shake",
+       "at": 0,
+       "dur": 0.6,
+       "sfx": "tick"
+      },
+      {
+       "do": "look",
+       "at": 0.1,
+       "yaw": -0.6,
+       "dur": 0.6,
+       "sfx": false
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "angle": "eye",
+    "from": "front-left",
+    "move": "static",
+    "look": [
+     0,
+     0.2,
+     0
+    ],
+    "crash": {
+     "at": "what?",
+     "dur": 0.3,
+     "shot": "close"
+    }
+   },
+   "fx": [
+    {
+     "punch": 0.2,
+     "at": "what?"
+    },
+    {
+     "icon": "interrobang",
+     "on": "hero",
+     "at": "what.",
+     "dur": 0.8
+    },
+    {
+     "stamp": {
+      "text": "+1 INCH",
+      "y": 0.62
+     },
+     "at": "what.+0.12"
+    }
+   ]
+  }
+ ]
+}
