@@ -19,7 +19,7 @@ book, low camera, glitch-cut in — *"In this school, every lie makes you grow o
 ## Title & tags
 `Every Lie = +1 Inch 😳 #shorts #roblox`
 Alt title: `Never Lie In This School 😱 #shorts #roblox`
-Tags: `#shorts #roblox #robloxstory #school #storytime #plotstiwist #comedy`
+Tags: `#shorts #roblox #robloxstory #school #storytime #plot-twist #comedy`
 
 ## Shot-by-shot script (lines = captions = VO, cut on the word)
 
